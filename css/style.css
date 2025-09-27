@@ -1,0 +1,489 @@
+@charset "UTF-8";
+/* 共通部分 */
+body {
+    font-family: 'Roboto','Noto Sans JP', sans-serif;
+    background: #Fff;
+    font-size: 16px;
+    color: #333333;
+    font-weight: 300;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+h1 {
+    font-size: 80px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 60px;
+    padding-bottom: 25px;
+    text-align: center;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    display: inline-block;
+    width: 80px;
+    height: 2px;
+    background-color: #ff9d00;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 300;
+    text-align: center;
+}
+
+a:hover {
+    opacity: 1;
+    transition: 0.5s;
+    color: #ff9d00;
+}
+
+.wrapper {
+    max-width: 1188px;
+    margin: 0 auto;
+    padding: 80px 4%;
+    /* display: flex; */
+    /* justify-content: space-between; */
+}
+
+.wrapper2 {
+    padding: 80px 0;
+}
+
+/* -- HEADER-- */
+/* .page-header {
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    right: 0;
+} */
+
+.main-nav {
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    right: 0;
+    display: flex;
+    font-size: 20px;
+    font-weight: 300;
+    /* background-color: #000000CB; */
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    gap: 40px;
+    width: 568px;
+    height: 80px;
+    align-items: center;
+    padding-left: 40px;
+    padding-right: 40px;
+    justify-content: space-between;
+    /* width: calc((100% - 80px) / 3); */
+}
+
+.main-nav li {
+    position: relative;
+}
+
+.main-nav li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 1px;
+    height: 30px;
+    top: 0;
+    right: -40px;
+    background-color: #fff;
+} 
+
+
+.header-hamburger {
+	/* position: relative; */
+	/* width: 50px; */
+    /* height:50px; */
+	cursor: pointer;
+	/* background:#fff; */
+}
+
+.header-hamburger span {
+    display: inline-block;
+    transition: all .4s;
+    position: absolute;
+    right: 13px;
+    height: 1px;
+	background-color: #FFFFFF;
+}
+
+.header-hamburger span:nth-of-type(1) {
+	top:20px;	
+    width: 50%;
+}
+
+.header-hamburger span:nth-of-type(2) {
+	top:30px;
+    width:30%;
+}
+
+/* --TOP-- */
+.kv {
+    position: relative;
+}
+.logo {
+    color: #fff;
+    font-weight: 500;
+    position: absolute;
+    top: 124px;
+    left: 0;
+    right: 0;
+    text-shadow: 5px 5px 10px #0000004D;
+    max-width: 1188px;
+    width: 100%;
+    padding: 0 4%;
+    margin: auto;
+    z-index: 100;
+}
+
+/* -- PRODUCT --  */
+.list-news {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.box h3 {
+    padding-top: 20px;
+}
+
+.name {
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 300;
+}
+
+.box {
+    width: 25%;
+    padding: 0 1%;
+    text-align: center;
+}
+
+.all-box {
+    display: flex;
+    justify-content: center;
+    gap: 60px 0;
+    flex-wrap: wrap;
+}
+
+
+/* -- ABOUT -- */
+
+.about {
+    background-image: url(../img/about.jpg);
+    background-size: cover;
+    color: #FFFFFF;
+    /* position: relative; */
+    /* height: 0%; */
+    /* padding-top: unquote("min(100vh,75%)"); */
+}
+
+.about-text p {
+    font-size: 24px;
+    max-width: 50%;
+    margin: 40px auto;
+}
+
+.button {
+    width: 300px;
+    height: 80px;
+    border: 1px solid #FFFFFF;
+    /* float:left; */
+    text-align: center;
+    line-height: 80px;
+    cursor: pointer;
+    position: relative;
+    /* box-sizing:border-box; */
+    overflow: hidden;
+    margin:0 auto ;
+}
+.button a {
+    font-size:24px;
+    font-weight: 300;
+    color:#FFFFFF;
+    text-decoration:none;
+    line-height:50px;
+    transition:all .5s ease;
+    z-index:2;
+    position:relative;
+}
+.eff-4{
+    width:300px;
+    height:80px;
+    left:-300px;
+    background: #ff9d00;
+    position:absolute;
+    transition:all .5s ease;
+    z-index:1;
+}
+
+.button:hover .eff-4{
+    left:0;
+}
+.button:hover a{
+    color:#fff;
+}
+
+.arrow_r::after {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border: 0;
+    border-top: 1px solid #FFFFFF;
+    border-right: 1px solid #FFFFFF;
+    position: absolute;
+    top: 50%;
+    /* left: 0; */
+    right: -80px;
+    margin-top: -5px;
+    transform: rotate(45deg);
+}
+
+/* .button:hover::before{
+    left:20%;
+} */
+
+.button:hover::after{
+    right:-5%;
+}
+
+
+/* -- Shop --  */
+.map {
+    width: 100%;
+    height: 400px;
+    margin-bottom: 40px;
+}
+.shop-text p {
+    text-align: center;
+}
+
+/* -- CONTACT --*/
+.contact {
+    background-image: url(../img/contact.jpg);
+    align-items: center;
+    margin-bottom: 80px;
+    position: relative;
+    height: 0%;
+    padding-top: unquote("min(100vh,75%)");
+}
+
+.contact p {
+    margin: 20px 0;
+}
+
+.contact-text {
+    color: #FFFFFF;
+}
+
+.contact-text p{
+    font-size: 30px;
+    text-align: center;
+}
+
+/* -- FOOTER -- */
+footer {
+    border-top: solid 1px #707070;
+    padding: 40px 0;
+    text-align: center;
+}
+
+footer p {
+    margin-bottom: 40px;
+}
+
+footer small {
+    font-size: 14px;
+    padding-bottom: 40px;
+}
+
+.footer-list {
+    display: flex;
+    gap: 40px;
+    width: 485px;
+    height: 30px;
+    text-align: center;
+    /* align-items: center; */
+    justify-content: space-evenly;
+    margin: 40px auto;
+    /* width: calc((100% - 80px) / 3); */
+}
+
+.footer-list li {
+    position: relative;
+}
+
+.footer-list li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    display: inline-block;
+    width: 1px;
+    height: 20px;
+    top: 0;
+    right: -40px;
+    background-color: #333;
+} 
+
+.sp {
+    display: none;
+}
+.header-hamburger {
+    display: none;
+}
+
+/* -- モバイル版 -- */
+@media screen and (max-width: 750px) {
+    .pc {
+        display: none;
+    }
+
+    .sp {
+        display: block;
+    }
+
+    h2 {
+        margin-bottom: 40px;
+    }
+
+    .wrapper {
+        padding: 60px 4%;
+    }
+
+    .wrapper2 {
+        padding: 60px 0;
+    }
+
+    /* -- HEADER -- */
+    .logo {
+        font-size: 40px;
+        position: absolute;
+        top: 100px;
+    }
+    .main-nav {
+        font-size: 20px;
+        gap: 40px;
+        width: 210px;
+        height: calc(100vh - 50px);
+        position: fixed;
+        top: 50px;
+        right: -210px;
+        justify-content: flex-start;
+        flex-direction: column;
+        padding: 60px 0 0;
+        transition: .5s;
+    }
+    .active .main-nav {
+        right: 0;
+    }
+    
+    .main-nav li:not(:last-child)::after {
+        display: none;
+    }
+    .main-nav a:hover {
+        opacity: 1;
+        transition: 0.5s;
+        color: #FFCE7F;
+    }
+    .header-hamburger {
+        width: 50px;
+        height: 50px;
+        background-color: #000000CB;
+        display: block;
+        position: fixed;
+        right: 0;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .active .header-hamburger span:nth-of-type(1) {
+        transform: rotate(-45deg);	
+        top: 25px;
+    }
+    
+    .active .header-hamburger span:nth-of-type(2) {
+        transform: rotate(45deg);
+        top:25px;
+        width:50%;
+    }
+
+    .kv {
+        background-position: center;
+    }
+
+    /* -- PRODUCT -- */
+    .name {
+        margin-top: 20px;
+        /* margin-bottom: 40px; */
+    }
+    .all-box {
+        flex-direction: column;
+        gap: 40px 0;
+        /* display: block; */
+        /* column-gap: 40px; */
+    }
+    .box {
+        width: 100%;
+        height: auto;
+        align-items: center;
+    }
+
+    /* -- ABOUT -- */
+    .about-text p {
+        max-width: 100%;
+        font-size: 16px;
+        /* padding: 40px 0; */
+        margin: 40px 30px;
+    }
+    
+
+    /* -- Shop -- */
+    .shop-text p {
+        padding-top: 20px;
+    }
+
+
+    /* -- CONTACT -- */
+    .contact-text p{
+        font-size: 20px;
+    }
+
+
+    /* -- FOOTER -- */
+    footer p {
+        font-size: 20px;
+    }
+
+    .footer-list {
+        display: block;
+        width: initial;
+        height: initial;
+        align-items: center;
+    }
+
+    .footer-list li {
+        margin: 20px 0;
+    }
+
+    .footer-list li:not(:last-child)::after {
+        display: none;
+    } 
+}
+
+
